@@ -5,6 +5,10 @@
 
 A full-stack **MERN (MongoDB, Express.js, React, Node.js)** healthcare platform featuring an **AI Symptom Analyzer**, **Smart Doctor Recommendation & Appointment Booking**, **Role-Based Authentication (Patient & Doctor)**, **Doctor Dashboard**, and **Digital PDF Prescription Generation**.
 
+## 📸 Live Demo Preview
+
+![MediAI Live Demo](./docs/demo.png)
+
 ---
 
 ## ✨ Key Features
