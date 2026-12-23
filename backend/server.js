@@ -66,7 +66,40 @@ const SEED_DOCTORS = [
 
 // --- Optional MongoDB Connection + In-Memory Fallback ---
 let useMongo = false;
-let appointmentsMemory = [];
+let appointmentsMemory = [
+  {
+    id: 'appt-demo-1',
+    patientName: 'Rahul Verma',
+    patientEmail: 'patient@demo.com',
+    doctorId: 'doc-1',
+    doctorName: 'Dr. Ananya Sharma',
+    specialty: 'General Physician',
+    date: '2026-12-24',
+    slot: '10:00 AM',
+    symptoms: 'Mild fever and headache since 2 days',
+    status: 'Completed',
+    prescription: {
+      diagnosis: 'Viral Fever',
+      medicines: 'Paracetamol 500mg - 1 tab twice daily\nORS Solution - 1 glass after meals',
+      notes: 'Take adequate rest and stay hydrated.',
+      issuedAt: '23/12/2026'
+    },
+    createdAt: new Date().toISOString()
+  },
+  {
+    id: 'appt-demo-2',
+    patientName: 'Priya Singh',
+    patientEmail: 'priya@demo.com',
+    doctorId: 'doc-2',
+    doctorName: 'Dr. Rajesh Verma',
+    specialty: 'Cardiologist',
+    date: '2026-12-25',
+    slot: '09:30 AM',
+    symptoms: 'Occasional chest tightness and fatigue',
+    status: 'Confirmed',
+    createdAt: new Date().toISOString()
+  }
+];
 const usersMemory = [
   {
     id: 'user-patient-1',
