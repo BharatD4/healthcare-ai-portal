@@ -1,5 +1,8 @@
 # 🏥 MediAI — AI-Powered Hospital Management & Symptom Checker Portal
 
+🔗 **Live Website:** https://healthcare-ai-portal-g9rrw6mzs-bharatd4s-projects.vercel.app  
+⚙️ **Backend API:** https://healthcare-ai-portal-3cyv.onrender.com
+
 A full-stack **MERN (MongoDB, Express.js, React, Node.js)** healthcare platform featuring an **AI Symptom Analyzer**, **Smart Doctor Recommendation & Appointment Booking**, **Role-Based Authentication (Patient & Doctor)**, **Doctor Dashboard**, and **Digital PDF Prescription Generation**.
 
 ---
